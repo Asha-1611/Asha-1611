@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" fill="none">
+  <defs>
+    <radialGradient id="hpAura" cx="78%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.4); }
+    }
+    @keyframes dashGlide {
+      to { stroke-dashoffset: -40; }
+    }
+    .pdot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .glide { stroke-dasharray: 5 7; animation: dashGlide 2.2s linear infinite; }
+  </style>
+
+  <!-- Frameless Soft Radial Glow (No Outer Box!) -->
+  <ellipse cx="770" cy="125" rx="230" ry="118" fill="url(#hpAura)"/>
+
+  <!-- Sleek Vertical Left Accent Bar -->
+  <rect x="24" y="24" width="3" height="202" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Left Editorial Founder Story (Zero Numbers, Zero Cloud Words, Zero Boxes) -->
+  <g transform="translate(48, 36)">
+    <circle class="pdot" cx="5" cy="0" r="3.8" fill="#10b981" filter="url(#sparkGlow)"/>
+    <text x="18" y="4" class="mono" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="2.2">FOUNDER &amp; CREATOR</text>
+
+    <text x="0" y="46" class="sans" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.8">HirePathway</text>
+    <text x="234" y="45" class="mono" font-size="14" font-weight="600" fill="#38bdf8">hirepathwayjobs.in</text>
+
+    <text x="0" y="84" class="sans" font-size="15.5" font-weight="500" fill="#e2e8f0">Starting a career should never feel like navigating noise and guesswork.</text>
+    <text x="0" y="110" class="sans" font-size="14" fill="#94a3b8">I founded HirePathway to give students and fresh graduates a clear, trusted bridge</text>
+    <text x="0" y="132" class="sans" font-size="14" fill="#94a3b8">to their first real opportunity — hand-checked entry-level roles, direct official</text>
+    <text x="0" y="154" class="sans" font-size="14" fill="#94a3b8">applications, and practical career playbooks built to turn preparation into offers.</text>
+
+    <text x="0" y="192" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8" letter-spacing="0.8">EXPLORE HIREPATHWAYJOBS.IN  &#x2197;</text>
+  </g>
+
+  <!-- Right Side: Frameless Animated Rising Pathway Arc (Symbolizing Campus -> Career) -->
+  <g transform="translate(650, 22)">
+    <!-- Subtle Horizon & Rising Pathway Curves -->
+    <path d="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+    <path class="glide" d="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34" stroke="url(#arcGrad)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Gliding Light Orb Travelling Up the Career Pathway -->
+    <circle r="5" fill="#7dd3fc" filter="url(#sparkGlow)">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34"/>
+    </circle>
+    <circle r="3.5" fill="#34d399" filter="url(#sparkGlow)">
+      <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" path="M 20 188 C 100 185, 145 140, 200 98 C 245 64, 280 42, 322 34"/>
+    </circle>
+
+    <!-- Milestone Nodes along the Curve (Frameless Floating Dots + Labels) -->
+    <circle cx="24" cy="188" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="38" y="192" class="mono" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1">PREPARATION</text>
+
+    <circle cx="152" cy="134" r="5.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="168" y="138" class="mono" font-size="10.5" font-weight="700" fill="#bae6fd" letter-spacing="1">VERIFIED ROLES</text>
+
+    <circle cx="256" cy="60" r="5.5" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+    <text x="148" y="64" class="mono" font-size="10.5" font-weight="700" fill="#a7f3d0" letter-spacing="1">DIRECT APPLY</text>
+
+    <circle class="pdot" cx="322" cy="34" r="7" fill="#10b981" filter="url(#sparkGlow)"/>
+    <text x="322" y="16" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#ffffff" letter-spacing="1.4">FIRST OFFER</text>
+  </g>
+</svg>
